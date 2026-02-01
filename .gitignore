@@ -1,0 +1,6 @@
+# CEF / Chromium binaries
+Chromium Embedded Framework.framework/
+cef_binary_*/
+build-cef/
+*.app
+
