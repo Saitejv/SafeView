@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/saitejvelaga/Documents/projects/SafeView/build/cmake_install.cmake",
+		"/Users/saitejvelaga/Documents/projects/SafeView/build/interception-core/cmake_install.cmake",
+		"/Users/saitejvelaga/Documents/projects/SafeView/build/browser-engine/cmake_install.cmake",
+		"/Users/saitejvelaga/Documents/projects/SafeView/build/browser-engine/libcef_dll_wrapper/cmake_install.cmake",
+		"/Users/saitejvelaga/Documents/projects/SafeView/build/safeview-app/cmake_install.cmake",
+		"/Users/saitejvelaga/Documents/projects/SafeView/build/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,12 @@
+safeview.tests 1 0.211559
+safeview.test_versions 16 0
+safeview.test_pal 19 0.0210739
+safeview.test_ring_buffers 12 0.015436
+safeview.test_av_sync 11 0.0131821
+safeview.test_av_pipeline 8 0.0191137
+safeview.test_frame_downsample 6 0.0265543
+safeview.test_luminance_delta 6 0.0308851
+safeview.test_flash_frequency 4 0.0436805
+safeview.test_cef_offscreen 0 0
+---
+safeview.test_cef_offscreen

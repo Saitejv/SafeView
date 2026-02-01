@@ -1,0 +1,2 @@
+/usr/bin/ar qc libbrowser-engine.a "CMakeFiles/browser-engine.dir/src/browser_engine.cpp.o" "CMakeFiles/browser-engine.dir/src/cef_offscreen.cpp.o" "CMakeFiles/browser-engine.dir/src/cef_runtime.cpp.o"
+/usr/bin/ranlib libbrowser-engine.a

@@ -1,0 +1,28 @@
+browser-engine/libcef_dll_wrapper/CMakeFiles/libcef_dll_wrapper.dir/base/cef_dump_without_crashing.cc.o: \
+  /Users/saitejvelaga/Documents/projects/SafeView/cef_binary_144.0.12+g1a1008c+chromium-144.0.7559.110_macosarm64/libcef_dll/base/cef_dump_without_crashing.cc \
+  /Users/saitejvelaga/Documents/projects/SafeView/cef_binary_144.0.12+g1a1008c+chromium-144.0.7559.110_macosarm64/include/base/cef_dump_without_crashing.h \
+  /Users/saitejvelaga/Documents/projects/SafeView/cef_binary_144.0.12+g1a1008c+chromium-144.0.7559.110_macosarm64/include/cef_api_hash.h \
+  /Users/saitejvelaga/Documents/projects/SafeView/cef_binary_144.0.12+g1a1008c+chromium-144.0.7559.110_macosarm64/include/internal/cef_export.h \
+  /Users/saitejvelaga/Documents/projects/SafeView/cef_binary_144.0.12+g1a1008c+chromium-144.0.7559.110_macosarm64/include/base/cef_build.h \
+  /Users/saitejvelaga/Documents/projects/SafeView/cef_binary_144.0.12+g1a1008c+chromium-144.0.7559.110_macosarm64/include/cef_config.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/TargetConditionals.h \
+  /Users/saitejvelaga/Documents/projects/SafeView/cef_binary_144.0.12+g1a1008c+chromium-144.0.7559.110_macosarm64/include/cef_api_versions.h \
+  /Users/saitejvelaga/Documents/projects/SafeView/cef_binary_144.0.12+g1a1008c+chromium-144.0.7559.110_macosarm64/include/internal/cef_dump_without_crashing_internal.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/stddef.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config_site \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__configuration/abi.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__configuration/compiler.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__configuration/platform.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__configuration/availability.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__configuration/language.h \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/stddef.h \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_header_macro.h \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_ptrdiff_t.h \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_size_t.h \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_wchar_t.h \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_null.h \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_nullptr_t.h \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_max_align_t.h \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_offsetof.h

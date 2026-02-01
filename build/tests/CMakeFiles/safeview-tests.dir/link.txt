@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names "CMakeFiles/safeview-tests.dir/test_versions.cpp.o" "CMakeFiles/safeview-tests.dir/test_pal.cpp.o" -o safeview-tests  ../interception-core/libinterception-core.a ../browser-engine/libbrowser-engine.a -framework Cocoa -framework Metal -framework MetalKit -framework AVFoundation -framework CoreAudio

@@ -1,0 +1,152 @@
+Start testing: Feb 01 17:14 EST
+----------------------------------------------------------
+1/9 Testing: safeview.test_versions
+1/9 Test: safeview.test_versions
+Command: ""
+Directory: /Users/saitejvelaga/Documents/projects/SafeView/build/tests
+"safeview.test_versions" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"safeview.test_versions" end time: Feb 01 17:14 EST
+"safeview.test_versions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/9 Testing: safeview.test_pal
+2/9 Test: safeview.test_pal
+Command: "/Users/saitejvelaga/Documents/projects/SafeView/build/tests/safeview-test-pal"
+Directory: /Users/saitejvelaga/Documents/projects/SafeView/build/tests
+"safeview.test_pal" start time: Feb 01 17:14 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.40 sec
+----------------------------------------------------------
+Test Passed.
+"safeview.test_pal" end time: Feb 01 17:14 EST
+"safeview.test_pal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/9 Testing: safeview.test_ring_buffers
+3/9 Test: safeview.test_ring_buffers
+Command: "/Users/saitejvelaga/Documents/projects/SafeView/build/tests/safeview-test-ring-buffers"
+Directory: /Users/saitejvelaga/Documents/projects/SafeView/build/tests
+"safeview.test_ring_buffers" start time: Feb 01 17:14 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"safeview.test_ring_buffers" end time: Feb 01 17:14 EST
+"safeview.test_ring_buffers" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/9 Testing: safeview.test_av_sync
+4/9 Test: safeview.test_av_sync
+Command: "/Users/saitejvelaga/Documents/projects/SafeView/build/tests/safeview-test-av-sync"
+Directory: /Users/saitejvelaga/Documents/projects/SafeView/build/tests
+"safeview.test_av_sync" start time: Feb 01 17:14 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Passed.
+"safeview.test_av_sync" end time: Feb 01 17:14 EST
+"safeview.test_av_sync" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/9 Testing: safeview.test_av_pipeline
+5/9 Test: safeview.test_av_pipeline
+Command: "/Users/saitejvelaga/Documents/projects/SafeView/build/tests/safeview-test-av-pipeline"
+Directory: /Users/saitejvelaga/Documents/projects/SafeView/build/tests
+"safeview.test_av_pipeline" start time: Feb 01 17:14 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Passed.
+"safeview.test_av_pipeline" end time: Feb 01 17:14 EST
+"safeview.test_av_pipeline" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/9 Testing: safeview.test_frame_downsample
+6/9 Test: safeview.test_frame_downsample
+Command: "/Users/saitejvelaga/Documents/projects/SafeView/build/tests/safeview-test-frame-downsample"
+Directory: /Users/saitejvelaga/Documents/projects/SafeView/build/tests
+"safeview.test_frame_downsample" start time: Feb 01 17:14 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"safeview.test_frame_downsample" end time: Feb 01 17:14 EST
+"safeview.test_frame_downsample" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/9 Testing: safeview.test_luminance_delta
+7/9 Test: safeview.test_luminance_delta
+Command: "/Users/saitejvelaga/Documents/projects/SafeView/build/tests/safeview-test-luminance-delta"
+Directory: /Users/saitejvelaga/Documents/projects/SafeView/build/tests
+"safeview.test_luminance_delta" start time: Feb 01 17:14 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"safeview.test_luminance_delta" end time: Feb 01 17:14 EST
+"safeview.test_luminance_delta" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/9 Testing: safeview.test_flash_frequency
+8/9 Test: safeview.test_flash_frequency
+Command: "/Users/saitejvelaga/Documents/projects/SafeView/build/tests/safeview-test-flash-frequency"
+Directory: /Users/saitejvelaga/Documents/projects/SafeView/build/tests
+"safeview.test_flash_frequency" start time: Feb 01 17:14 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"safeview.test_flash_frequency" end time: Feb 01 17:14 EST
+"safeview.test_flash_frequency" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/9 Testing: safeview.test_cef_offscreen
+9/9 Test: safeview.test_cef_offscreen
+Command: "/Users/saitejvelaga/Documents/projects/SafeView/build/tests/safeview-test-cef-offscreen"
+Directory: /Users/saitejvelaga/Documents/projects/SafeView/build/tests
+"safeview.test_cef_offscreen" start time: Feb 01 17:14 EST
+Output:
+----------------------------------------------------------
+[SafeView][CEF] OnBeforeCommandLineProcessing type=
+[65285:4971970:0201/171420.458778:ERROR:chrome/browser/net/system_network_context_manager.cc:961] Cannot use V8 Proxy resolver in single process mode.
+[65285:4971970:0201/171420.535866:ERROR:chrome/browser/net/system_network_context_manager.cc:961] Cannot use V8 Proxy resolver in single process mode.
+[65285:4971970:0201/171420.563792:ERROR:chrome/browser/net/system_network_context_manager.cc:961] Cannot use V8 Proxy resolver in single process mode.
+[SafeView][CEF] First OSR frame 640x360 received. dirtyRects=1 type=0
+[SafeView][CEF] First pixel BGRA=(255,255,255,255)
+[SafeView][CEF] OSR frame 0 sample_nonzero=4096/4096
+[SafeView][CEF] OSR frame 1 sample_nonzero=4096/4096
+[SafeView][CEF] OSR frame 2 sample_nonzero=4096/4096
+[SafeView][CEF] OSR frame 3 sample_nonzero=4096/4096
+[SafeView][CEF] OSR frame 4 sample_nonzero=4096/4096
+[65285:4972035:0201/171423.972871:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: PHONE_REGISTRATION_ERROR
+[65285:4972035:0201/171423.973423:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: PHONE_REGISTRATION_ERROR
+CEF OSR smoke: frames=480 nonzero=yes audio=0 audio_ok=no
+<end of output>
+Test time =   9.99 sec
+----------------------------------------------------------
+Test Failed.
+"safeview.test_cef_offscreen" end time: Feb 01 17:14 EST
+"safeview.test_cef_offscreen" time elapsed: 00:00:09
+----------------------------------------------------------
+
+End testing: Feb 01 17:14 EST
